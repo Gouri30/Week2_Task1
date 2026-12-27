@@ -1,0 +1,101 @@
+order_id,customer_id,product_name,category,quantity,unit_price,total_amount,order_date,payment_mode,delivery_status,city_or_region,category_encoded,payment_mode_encoded,delivery_status_encoded,city_or_region_encoded
+ORD0001,CUST016,Mobile Phone,Electronics,1,18869.58,18869.58,2026-04-25,Credit Card,Delivered,Mumbai,4,1,2,1
+ORD0002,CUST006,Running Shoes,Fashion,4,2900.34,11601.36,2026-04-22,Credit Card,Delivered,Nashik,5,1,2,3
+ORD0003,CUST018,Water Bottle, Accessories ,4,424.84,1699.36,2026-01-04,Credit Card,Cancelled,Kolhapur,0,1,0,0
+ORD0004,CUST022,Desk,Furniture,2,11316.75,22633.5,2026-02-22,UPI,Cancelled,Unknown,6,4,0,8
+ORD0005,CUST003,Notebook,Stationery,3,81.66,244.98,2026-08-24,Net Banking,Delivered,Nagpur,7,3,2,2
+ORD0006,Unknown,Mobile Phone,Electronics,5,17255.44,86277.2,2026-10-23,Credit Card,Delivered,Pune,4,1,2,5
+ORD0007,CUST015,Office Chair,Furniture,3,8227.83,24683.489999999998,2026-02-21,Cash,Pending,Solapur,6,0,4,7
+ORD0008,CUST014,Notebook,Stationery,2,77.92,155.84,2026-05-17,UPI,Shipped,Nashik,7,4,5,3
+ORD0009,CUST015,Headphones,Electronics,4,1463.84,5855.36,2026-06-16,UPI,Shipped,Pune,4,4,5,5
+ORD0010,CUST014,Notebook,Stationery,4,2934.82,11739.28,2026-10-18,Debit Card,Shipped,Solapur,7,2,5,7
+ORD0011,CUST009,Pen Pack,Stationery,4,111.43,445.72,2026-05-07,Net Banking,Pending,Nagpur,7,3,4,2
+ORD0012,CUST009,Running Shoes,Fashion,4,3111.68,12446.72,2026-09-18,Cash,Delivered,Pune,5,0,2,5
+ORD0013,CUST028,Mobile Phone,Electronics,2,18458.81,36917.62,2026-11-02,UPI,Unknown,Nagpur,4,4,6,2
+ORD0014,CUST001,Running Shoes,Fashion,4,3218.63,12874.52,2026-02-28,Net Banking,Pending,Kolhapur,5,3,4,0
+ORD0015,CUST030,Unknown,Electronics,3,17765.15,53295.450000000004,2026-01-02,Debit Card,Shipped,Mumbai,4,2,5,1
+ORD0016,CUST010,Desk,Furniture,5,12261.53,61307.65,2026-07-11,Credit Card,Delivered ,Kolhapur,6,1,3,0
+ORD0017,CUST024,Backpack,Accessories,1,1660.27,1660.27,2026-06-07,Credit Card,Delivered,Nashik,3,1,2,3
+ORD0018,CUST032,Running Shoes,Fashion,1,2934.82,2934.82,2026-02-05,Net Banking,Shipped,Phaltan,5,3,5,4
+ORD0019,CUST034,Backpack,Accessories,3,1679.45,5038.35,2026-11-07,Cash,Shipped,Nashik,3,0,5,3
+ORD0020,CUST024,Desk,Furniture,4,13188.36,52753.44,2026-08-13,Net Banking,Cancelled,Mumbai,6,3,0,1
+ORD0021,CUST002,Office Chair,Furniture,2,6846.04,13692.08,2026-10-29,Net Banking,Shipped,Nashik,6,3,5,3
+ORD0022,CUST004,Laptop,Electronics,1,57286.25,57286.25,2026-04-28,UPI,Delivered,Kolhapur,4,4,2,0
+ORD0023,Unknown,Mobile Phone,Electronics,5,17056.82,85284.1,2026-04-20,Net Banking,Shipped,Solapur,4,3,5,7
+ORD0024,CUST013,Office Chair,Furniture,4,7961.25,31845.0,2026-02-18,UPI,Cancelled,Kolhapur,6,4,0,0
+ORD0025,CUST004,Pen Pack,Stationery,4,119.21,476.84,2026-11-27,UPI,Delivered,Nagpur,7,4,2,2
+ORD0026,CUST013,Notebook,Stationery,1,75.98,75.98,2026-10-02,Cash,Shipped,Nagpur,7,0,5,2
+ORD0027,CUST005,Headphones,Electronics,3,1488.79,4466.37,2026-08-15,Unknown,Delivered,Pune,4,5,2,5
+ORD0028,CUST016,Water Bottle,Accessories,1,492.21,492.21,2026-03-27,Cash,Cancelled,Solapur,3,0,0,7
+ORD0029,CUST011,Office Chair,Furniture,4,8103.66,32414.64,2026-07-14,UPI,Cancelled,Satara,6,4,0,6
+ORD0030,CUST032,Backpack,Accessories,3,1772.28,5316.84,2026-03-21,Credit Card,Pending,Nashik,3,1,4,3
+ORD0031,CUST004,Laptop,Electronics,5,57593.11,287965.55,2026-06-10,UPI,Delivered,Solapur,4,4,2,7
+ORD0032,CUST033,Water Bottle,Unknown,5,419.17,2095.85,2026-02-11,Credit Card,Delivered,Mumbai,8,1,2,1
+ORD0033,CUST016,Office Chair,Furniture,4,6929.83,27719.32,2026-10-24,Net Banking,Delivered,Mumbai,6,3,2,1
+ORD0034,CUST021,Pen Pack,Stationery,5,121.57,607.8499999999999,2026-05-14,Credit Card,Pending,Nashik,7,1,4,3
+ORD0035,CUST020,Desk,Furniture,4,11114.11,44456.44,2026-08-23,Debit Card,Delivered,Pune,6,2,2,5
+ORD0036,CUST007,Backpack,Accessories,5,1979.44,9897.2,2026-02-07,Net Banking,Shipped,Satara,3,3,5,6
+ORD0037,CUST016,Headphones,Electronics,3,1614.26,4842.78,2026-07-09,Debit Card,Shipped,Solapur,4,2,5,7
+ORD0038,CUST034,Water Bottle,Accessories,3,460.05,1380.15,2026-01-05,Net Banking,Pending,Unknown,3,3,4,8
+ORD0039,CUST007,Headphones,Electronics,3,1384.63,4153.89,2026-10-11,Credit Card,Pending,Satara,4,1,4,6
+ORD0040,CUST014,Running Shoes,Fashion,2,3339.27,6678.54,2026-11-21,Debit Card,Cancelled,Satara,5,2,0,6
+ORD0041,CUST018,Laptop,Electronics,1,56477.13,56477.13,,UPI,Pending,Phaltan,4,4,4,4
+ORD0042,CUST028,Desk,Furniture,2,12578.95,25157.9,2026-10-15,UPI,Delivered,Mumbai,6,4,2,1
+ORD0043,CUST024,Headphones,Electronics,5,1360.81,6804.049999999999,2026-10-26,Net Banking,Shipped,Nagpur,4,3,5,2
+ORD0044,CUST003,Headphones,Electronics,1,1442.48,1442.48,2026-07-03,Credit Card,Shipped,Mumbai,4,1,5,1
+ORD0045,CUST027,Notebook, Stationery ,5,86.15,430.75,2026-11-14,Credit Card,Shipped,Phaltan,2,1,5,4
+ORD0046,CUST022,Headphones,Electronics,4,1357.44,5429.76,2026-07-30,Credit Card,Pending,Phaltan,4,1,4,4
+ORD0047,CUST031,Mobile Phone,Electronics,4,19339.8,77359.2,2026-04-24,Credit Card,Cancelled,Kolhapur,4,1,0,0
+ORD0048,CUST013,Desk,Furniture,2,11335.02,22670.04,2026-07-24,Debit Card,Pending,Mumbai,6,2,4,1
+ORD0049,CUST026,Desk,Furniture,3,12339.56,37018.68,2026-10-02,Debit Card,Delivered,Mumbai,6,2,2,1
+ORD0050,CUST017,Unknown,Furniture,2,12193.42,24386.84,2026-01-20,UPI,Cancelled,Kolhapur,6,4,0,0
+ORD0051,CUST033,Notebook,Stationery,4,81.7,326.8,2026-03-01,Cash,Shipped,Satara,7,0,5,6
+ORD0052,CUST035,Laptop,Electronics,4,49518.6,198074.4,2026-04-11,Debit Card,Cancelled,Mumbai,4,2,0,1
+ORD0053,CUST008,Notebook,Stationery,5,77.02,385.09999999999997,2026-06-03,Net Banking,Pending,Nagpur,7,3,4,2
+ORD0054,CUST009,Notebook,Stationery,4,83.16,332.64,2026-04-09,Cash,Cancelled ,Phaltan,7,0,1,4
+ORD0055,CUST001,Running Shoes,Fashion,5,2934.82,14674.1,2026-06-05,Debit Card,Shipped,Nagpur,5,2,5,2
+ORD0056,CUST030,Running Shoes,Fashion,5,3299.01,16495.050000000003,2026-08-15,Cash,Shipped,Solapur,5,0,5,7
+ORD0057,CUST022,Headphones,Electronics,1,1435.14,1435.14,2026-02-17,Credit Card,Pending,Nashik,4,1,4,3
+ORD0058,CUST016,Office Chair,Furniture,2,6786.64,13573.28,2026-09-01,Net Banking,Delivered,Solapur,6,3,2,7
+ORD0059,CUST025,Pen Pack,Stationery,5,112.67,563.35,2026-09-11,Cash,Unknown,Phaltan,7,0,6,4
+ORD0060,CUST015,Laptop,Electronics,1,58062.62,58062.62,2026-04-01,Net Banking,Cancelled,Pune,4,3,0,5
+ORD0061,CUST008,Water Bottle,Accessories,2,487.57,975.14,2026-08-22,Credit Card,Cancelled,Kolhapur,3,1,0,0
+ORD0062,CUST033,Backpack,Accessories,5,1913.4,9567.0,2026-08-07,Unknown,Cancelled,Phaltan,3,5,0,4
+ORD0063,CUST016,Backpack,Accessories,4,1713.31,6853.24,2026-11-23,Debit Card,Cancelled,Nashik,3,2,0,3
+ORD0064,CUST019,Desk,Furniture,4,10985.96,43943.84,2026-05-01,Debit Card,Pending,Kolhapur,6,2,4,0
+ORD0065,CUST015,Water Bottle,Accessories,1,417.45,417.45,2026-07-16,Credit Card,Shipped,Mumbai,3,1,5,1
+ORD0066,CUST030,Pen Pack,Stationery,4,115.94,463.76,2026-08-01,UPI,Shipped,Nagpur,7,4,5,2
+ORD0067,CUST002,Pen Pack,Stationery,5,130.71,653.5500000000001,2026-10-22,Cash,Cancelled,Pune,7,0,0,5
+ORD0068,CUST027,Notebook,Stationery,3,84.06,252.18,2026-10-03,Net Banking,Shipped,Solapur,7,3,5,7
+ORD0069,CUST002,Office Chair,Furniture,3,7403.75,22211.25,2026-07-19,Debit Card,Cancelled,Phaltan,6,2,0,4
+ORD0070,CUST035,Backpack,Accessories,2,1973.06,3946.12,2026-01-14,Cash,Delivered,Mumbai,3,0,2,1
+ORD0071,CUST012,Pen Pack,Stationery,2,128.8,257.6,2026-01-26,Debit Card,Cancelled,Kolhapur,7,2,0,0
+ORD0072,Unknown,Office Chair,Furniture,4,7240.27,28961.08,2026-05-23,Cash,Pending,Mumbai,6,0,4,1
+ORD0073,CUST004,Backpack,Accessories,1,1889.65,1889.65,2026-06-29,Credit Card,Delivered,Pune,3,1,2,5
+ORD0074,CUST002,Laptop,Electronics,2,51692.97,103385.94,2026-11-15,Credit Card,Shipped,Phaltan,4,1,5,4
+ORD0075,CUST014,Backpack,Accessories,1,1823.03,1823.03,2026-08-27,Debit Card,Pending,Phaltan,3,2,4,4
+ORD0076,CUST008,Running Shoes,Fashion,5,3496.79,17483.95,2026-03-25,Debit Card,Delivered,Pune,5,2,2,5
+ORD0077,CUST025,Desk,Furniture,5,12425.63,62128.149999999994,2026-07-23,Credit Card,Delivered,Nashik,6,1,2,3
+ORD0078,CUST008,Mobile Phone,Electronics,3,19261.06,57783.18000000001,2026-10-17,UPI,Pending,Nagpur,4,4,4,2
+ORD0079,CUST022,Notebook,Stationery,1,80.1,80.1,2026-01-07,Cash,Cancelled,Mumbai,7,0,0,1
+ORD0080,CUST030,Pen Pack,Stationery,3,123.25,369.75,2026-03-20,Cash,Shipped,Unknown,7,0,5,8
+ORD0081,CUST030,Running Shoes,Fashion,5,3375.77,16878.85,2026-08-12,Net Banking,Pending,Kolhapur,5,3,4,0
+ORD0082,CUST029,Office Chair,Furniture,1,7168.39,7168.39,2026-05-05,Cash,Cancelled,Kolhapur,6,0,0,0
+ORD0083,CUST012,Laptop,Electronics,4,58860.48,235441.92,2026-09-07,Credit Card,Pending,Satara,4,1,4,6
+ORD0084,CUST018,Notebook,Unknown,3,86.09,258.27,2026-10-12,UPI,Shipped,Mumbai,8,4,5,1
+ORD0085,CUST016,Office Chair,Furniture,4,7482.87,29931.48,2026-09-01,Cash,Cancelled,Pune,6,0,0,5
+ORD0086,CUST016,Mobile Phone,Electronics,3,16997.75,50993.25,2026-06-06,Net Banking,Pending,Solapur,4,3,4,7
+ORD0087,CUST022,Water Bottle,Accessories,5,435.94,2179.7,2026-06-30,Cash,Pending,Satara,3,0,4,6
+ORD0088,CUST013,Desk,Furniture,2,11089.57,22179.14,2026-06-11,UPI,Shipped,Nashik,6,4,5,3
+ORD0089,CUST034,Office Chair,Furniture,4,7164.75,28659.0,2026-11-02,Debit Card,Unknown,Nashik,6,2,6,3
+ORD0090,CUST020,Desk,Furniture,2,11666.11,23332.22,2026-01-08,Net Banking,Shipped,Satara,6,3,5,6
+ORD0091,CUST009,Laptop,Electronics,1,55586.95,55586.95,2026-11-23,Cash,Delivered,Pune,4,0,2,5
+ORD0092,CUST029,Running Shoes,Fashion,3,3180.41,9541.23,2026-06-24,Credit Card,Delivered,Satara,5,1,2,6
+ORD0093,CUST026,Backpack,Accessories,1,1915.96,1915.96,,UPI,Delivered,Phaltan,3,4,2,4
+ORD0094,CUST006,Headphones,Electronics,5,1634.74,8173.7,2026-05-08,UPI,Cancelled,Nashik,4,4,0,3
+ORD0095,CUST029,Water Bottle,Accessories,4,445.55,1782.2,2026-06-02,Net Banking,Cancelled,Satara,3,3,0,6
+ORD0096,CUST007,Running Shoes,Fashion,5,2918.55,14592.75,2026-04-17,Credit Card,Pending,Mumbai,5,1,4,1
+ORD0097,CUST005,Headphones, Electronics ,2,1402.14,2804.28,2026-03-22,UPI,Cancelled,Solapur,1,4,0,7
+ORD0098,CUST015,Running Shoes,Fashion,4,3066.41,12265.64,2026-05-28,Debit Card,Cancelled,Mumbai,5,2,0,1
+ORD0099,CUST013,Office Chair,Furniture,3,7931.74,23795.22,2026-08-06,UPI,Shipped,Phaltan,6,4,5,4
+ORD0100,CUST011,Desk,Furniture,2,10971.38,21942.76,2026-06-07,Net Banking,Pending,Solapur,6,3,4,7
